@@ -10,5 +10,5 @@ In order to use the Shotgun Alembic Output, save your script as a Toolkit work f
 
 Rather than entering a path by hand, you just specify which configuration to use and the Toolkit will compute the rest of the path automatically. You can see the computed path in the UI. The location where the renders are written to depends on the Toolkit configuration.
 
-The output alembic files will be versioned and the version number will always follow the current nuke script version which will be incremented automatically when you publish using Multi Publish.
+The output alembic files will be versioned and the version number will always follow the current Houdini scene file version which will be incremented automatically when you publish using Multi Publish.
 
