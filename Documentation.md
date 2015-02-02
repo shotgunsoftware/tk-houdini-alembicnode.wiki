@@ -2,7 +2,7 @@ The Houdini Alembic Node App provides a custom Shotgun Alembic Output node which
 
 # General Use
 
-In order to use the Shotgun Alembic Output, save your script as a Toolkit work file first and then create a new node via the Shotgun menu in Houdini. This will create a node which looks similar to a normal alembic output node:
+In order to use the Shotgun Alembic Output, save your script as a Toolkit work file first and then create a new node via the TAB menu in Houdini. This will create a node which looks similar to a normal alembic output node:
 
 <center>
 ![Alembic Node](images/screenshot_a.png) 
