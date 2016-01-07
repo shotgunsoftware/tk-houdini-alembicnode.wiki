@@ -22,3 +22,29 @@ Rather than entering a path by hand, you just specify which output profile to us
 
 The output alembic files will be versioned and the version number will always follow the current Houdini scene file version which will be incremented automatically when you publish using Multi Publish.
 
+# Configuration
+
+The Toolkit alembic node provide the ability to specify multiple output profiles for an environment configuration. Here's an example of configuring the node with multiple profiles:
+
+<pre>
+  tk-houdini:
+    apps:
+      tk-houdini-alembicnode:
+        location: 
+          name: tk-houdini-alembicnode
+          type: app_store
+          version: v0.2.2
+        work_file_template: houdini_shot_work
+        default_node_name: tk_alembic_out
+        output_profiles:
+          - name: For Publishing
+            settings: {}
+            color: [255, 127, 0]
+            output_cache_template: houdini_shot_work_alembic_cache
+          - name: Local Testing
+            settings: {}
+            color: [0, 127, 255]
+            output_cache_template: houdini_shot_local_alembic_cache
+</pre>
+
+You can use the output profiles to alter the look of the node via the `color` field, and you can adjust individual parms on the underlying Alembic node by supplying key/value pairs matching those parms in the `settings` field. Finally, the `output_cache_template` field drives the output path for the alembic cache written to disk. 
