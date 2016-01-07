@@ -24,7 +24,7 @@ The output alembic files will be versioned and the version number will always fo
 
 # Configuration
 
-The Toolkit alembic node provide the ability to specify multiple output profiles for an environment configuration. Here's an example of configuring the node with multiple profiles:
+The Toolkit alembic node provides the ability to specify multiple output profiles for an environment configuration. Here's an example of configuring the node with multiple profiles:
 
 <pre>
   tk-houdini:
