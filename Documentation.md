@@ -39,11 +39,11 @@ The Toolkit alembic node provides the ability to specify multiple output profile
         output_profiles:
           - name: For Publishing
             settings: {}
-            color: [255, 127, 0]
+            color: [1.0, 0.5, 0.0]
             output_cache_template: houdini_shot_work_alembic_cache
           - name: Local Testing
             settings: {}
-            color: [0, 127, 255]
+            color: [0.0, 0.5, 1.0]
             output_cache_template: houdini_shot_local_alembic_cache
 </pre>
 
