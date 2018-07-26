@@ -8,6 +8,7 @@ questions about a particular release, don't hesitate to contact our support team
 
 - Fixes a bug with converting to a standard Houdini alembic node.
 - Fixes a bug with setting color values on node profiles. Color values now must be a list of rgb colors with values between 0.0 - 1.0.
+- Fixes a bug where specifying settings for a profile in the app's configuration would cause it to error when creating a node.
 
 # v0.3.0
 **2017-Nov-08**
